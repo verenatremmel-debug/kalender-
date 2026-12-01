@@ -183,16 +183,11 @@ UID:teams-2026-W49-do-in11a@ref-assistent
 DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261202T170000
 DTEND;TZID=Europe/Berlin:20261202T173000
-SUMMARY:Teams: Dateien für IN11a hochladen (Do 03.12.)
+SUMMARY:✓ Teams: Dateien für IN11a hochladen (Do 03.12.)
 DESCRIPTION:Dateien für die Schüler in Teams hochladen für Do 03.12. 3
  . Std.\nAbhaken in „Meine Unterrichtswoche“: Dateien für Schüler ho
  chladen.
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Teams: Dateien für IN11a hochladen (Do 03.12.)
-TRIGGER:PT0M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abgabe-2026-W49-do-in11b@ref-assistent
@@ -209,16 +204,11 @@ UID:teams-2026-W49-do-in11b@ref-assistent
 DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261202T170000
 DTEND;TZID=Europe/Berlin:20261202T173000
-SUMMARY:Teams: Dateien für IN11b hochladen (Do 03.12.)
+SUMMARY:✓ Teams: Dateien für IN11b hochladen (Do 03.12.)
 DESCRIPTION:Dateien für die Schüler in Teams hochladen für Do 03.12. 5
  . Std.\nAbhaken in „Meine Unterrichtswoche“: Dateien für Schüler ho
  chladen.
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Teams: Dateien für IN11b hochladen (Do 03.12.)
-TRIGGER:PT0M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abgabe-2026-W49-fr-oeb@ref-assistent
