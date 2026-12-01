@@ -152,36 +152,21 @@ UID:teams-2026-W49-mi-in@ref-assistent
 DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261201T170000
 DTEND;TZID=Europe/Berlin:20261201T173000
-SUMMARY:Teams: Dateien für IN11a hochladen (Mi 02.12.)
+SUMMARY:✓ Teams: Dateien für IN11a hochladen (Mi 02.12.)
 DESCRIPTION:Dateien für die Schüler in Teams hochladen für Mi 02.12. 8
  . Std.\nAbhaken in „Meine Unterrichtswoche“: Dateien für Schüler ho
  chladen.
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Teams: Dateien für IN11a hochladen (Mi 02.12.)
-TRIGGER:PT0M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abgabe-2026-W49-do-wa@ref-assistent
 DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261201T180000
 DTEND;TZID=Europe/Berlin:20261201T183000
-SUMMARY:Abgabe WA 11za (Do 03.12.)
+SUMMARY:✓ Abgabe WA 11za (Do 03.12.)
 DESCRIPTION:Unterlagen hochladen (Abgabe) für Do 03.12. 1. Std.\nAbhaken
   in „Meine Unterrichtswoche“: Hochladen (Abgabe).
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe WA 11za (Do 03.12.)
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe WA 11za (Do 03.12.)
-TRIGGER:-PT24H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abgabe-2026-W49-do-in11a@ref-assistent
@@ -240,20 +225,10 @@ UID:abgabe-2026-W49-fr-oeb@ref-assistent
 DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261202T180000
 DTEND;TZID=Europe/Berlin:20261202T183000
-SUMMARY:Abgabe ÖB 5b (Fr 04.12.)
+SUMMARY:✓ Abgabe ÖB 5b (Fr 04.12.)
 DESCRIPTION:Unterlagen hochladen (Abgabe) für Fr 04.12. 3. Std.\nAbhaken
   in „Meine Unterrichtswoche“: Hochladen (Abgabe).
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe ÖB 5b (Fr 04.12.)
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe ÖB 5b (Fr 04.12.)
-TRIGGER:-PT24H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abgabe-2026-W49-fr-wa@ref-assistent
@@ -280,20 +255,10 @@ UID:abgabe-2026-W50-di-oeb@ref-assistent
 DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261202T180000
 DTEND;TZID=Europe/Berlin:20261202T183000
-SUMMARY:Abgabe ÖB 5b (Di 08.12.)
+SUMMARY:✓ Abgabe ÖB 5b (Di 08.12.)
 DESCRIPTION:Unterlagen hochladen (Abgabe) für Di 08.12. 2. Std.\nAbhaken
   in „Meine Unterrichtswoche“: Hochladen (Abgabe).
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe ÖB 5b (Di 08.12.)
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe ÖB 5b (Di 08.12.)
-TRIGGER:-PT24H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abgabe-2026-W50-mi-in@ref-assistent
