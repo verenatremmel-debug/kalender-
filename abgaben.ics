@@ -142,16 +142,11 @@ UID:teams-2026-W51-mi-in@ref-assistent
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Berlin:20261215T170000
 DTEND;TZID=Europe/Berlin:20261215T173000
-SUMMARY:Teams: Dateien für IN11a hochladen (Mi 16.12.)
+SUMMARY:✓ Teams: Dateien für IN11a hochladen (Mi 16.12.)
 DESCRIPTION:Dateien für die Schüler in Teams hochladen für Mi 16.12. 8
  . Std.\nAbhaken in „Meine Unterrichtswoche“: Dateien für Schüler ho
  chladen.
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Teams: Dateien für IN11a hochladen (Mi 16.12.)
-TRIGGER:PT0M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abgabe-2026-W51-do-wa@ref-assistent
