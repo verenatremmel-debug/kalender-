@@ -153,92 +153,52 @@ UID:abgabe-2026-W51-do-wa@ref-assistent
 DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Berlin:20261215T180000
 DTEND;TZID=Europe/Berlin:20261215T183000
-SUMMARY:Abgabe WA 11za Ex/KA (Do 17.12.)
+SUMMARY:✓ Abgabe WA 11za Ex/KA (Do 17.12.)
 DESCRIPTION:Unterlagen hochladen (Abgabe) für Do 17.12. 1. Std (Ex/KA).\
  nAbhaken in „Meine Unterrichtswoche“: Hochladen (Abgabe).
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe WA 11za Ex/KA (Do 17.12.)
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe WA 11za Ex/KA (Do 17.12.)
-TRIGGER:-PT24H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abgabe-2026-W51-do-in11a@ref-assistent
 DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Berlin:20261214T180000
 DTEND;TZID=Europe/Berlin:20261214T183000
-SUMMARY:Abgabe IN11a (Do 17.12.)
+SUMMARY:✓ Abgabe IN11a (Do 17.12.)
 DESCRIPTION:Unterlagen hochladen (Abgabe) für Do 17.12. 3. Std.\nAbhaken
   in „Meine Unterrichtswoche“: Hochladen (Abgabe).
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe IN11a (Do 17.12.)
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe IN11a (Do 17.12.)
-TRIGGER:-PT24H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:teams-2026-W51-do-in11a@ref-assistent
 DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Berlin:20261216T170000
 DTEND;TZID=Europe/Berlin:20261216T173000
-SUMMARY:Teams: Dateien für IN11a hochladen (Do 17.12.)
+SUMMARY:✓ Teams: Dateien für IN11a hochladen (Do 17.12.)
 DESCRIPTION:Dateien für die Schüler in Teams hochladen für Do 17.12. 3
  . Std.\nAbhaken in „Meine Unterrichtswoche“: Dateien für Schüler ho
  chladen.
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Teams: Dateien für IN11a hochladen (Do 17.12.)
-TRIGGER:PT0M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abgabe-2026-W51-do-in11b@ref-assistent
 DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Berlin:20261214T180000
 DTEND;TZID=Europe/Berlin:20261214T183000
-SUMMARY:Abgabe IN11b (Do 17.12.)
+SUMMARY:✓ Abgabe IN11b (Do 17.12.)
 DESCRIPTION:Unterlagen hochladen (Abgabe) für Do 17.12. 5. Std.\nAbhaken
   in „Meine Unterrichtswoche“: Hochladen (Abgabe).
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe IN11b (Do 17.12.)
-TRIGGER:-PT2H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Abgabe IN11b (Do 17.12.)
-TRIGGER:-PT24H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:teams-2026-W51-do-in11b@ref-assistent
 DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Berlin:20261216T170000
 DTEND;TZID=Europe/Berlin:20261216T173000
-SUMMARY:Teams: Dateien für IN11b hochladen (Do 17.12.)
+SUMMARY:✓ Teams: Dateien für IN11b hochladen (Do 17.12.)
 DESCRIPTION:Dateien für die Schüler in Teams hochladen für Do 17.12. 5
  . Std.\nAbhaken in „Meine Unterrichtswoche“: Dateien für Schüler ho
  chladen.
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Teams: Dateien für IN11b hochladen (Do 17.12.)
-TRIGGER:PT0M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abgabe-2026-W51-fr-oeb@ref-assistent
